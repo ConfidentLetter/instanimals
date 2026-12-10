@@ -1,0 +1,1 @@
+document.addEventListener('click',e=>{if(e.target.closest('a[href^="#"]')){const id=e.target.closest('a[href^="#"]').getAttribute('href').slice(1);if(id&&document.getElementById(id)){e.preventDefault();document.getElementById(id).scrollIntoView({behavior:'smooth'});}}});
